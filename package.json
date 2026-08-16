@@ -1,0 +1,39 @@
+{
+  "name": "booth-reuploader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "tui": "node dist/cli.js tui",
+    "api": "node dist/cli.js api",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.10.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/blessed": "^0.1.27",
+    "@types/node": "^26.2.0",
+    "@types/terminal-kit": "^2.5.7",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1111.0",
+    "@aws-sdk/lib-storage": "^3.1111.0",
+    "@hono/node-server": "^2.1.1",
+    "blessed": "^0.1.81",
+    "hono": "^4.13.2",
+    "terminal-kit": "^3.1.4",
+    "undici": "^8.10.0"
+  }
+}
